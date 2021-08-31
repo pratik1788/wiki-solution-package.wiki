@@ -7,7 +7,7 @@ Docker Image for required component open source ( Kafka , zookeeper) developed c
 
 Step 1:
 
-Download docker compose file that combines required component to overall solution to run.  docker compose file is available within wiki-solution-package . Link for same is here : https://github.com/pratik1788/wiki-solution-package/blob/main/docker-compose.yml
+Download docker compose file that combines required component to overall solution to run.  docker compose file is available within wiki-solution-package . Link for same is here : https://github.com/pratik1788/wiki-solution-package/blob/main/docker-compose.yml & ensure that docker engine is running.
 
 Step 2: Using Terminal/Command Prompt Navigate to folder where above docker-compose file has been downloaded.
 
