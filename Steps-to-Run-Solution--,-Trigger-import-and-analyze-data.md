@@ -37,6 +37,8 @@ Step 3: Track Import Status using /import-status/{fileName}. & enter same file n
 
 Response will lay down steps that are completed, look for "dataSinkSuccessful" as event name to ensure that file load is complete. It is observed that file load of 5 M record is taking around 20 minute.
 
+### Steps to Analyze Data
+
 Step 4 : find Top 10 Page by Language   go to data-analyzer-controller & click on /getTop10byLanguage/{yearMonthDay}/{hour}}
 
 enter yearMonthDay as 20120101
