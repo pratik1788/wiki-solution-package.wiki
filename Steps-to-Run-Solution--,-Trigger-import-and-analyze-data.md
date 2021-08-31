@@ -12,3 +12,7 @@ Download docker compose file that combines required component to overall solutio
 Step 2: Using Terminal/Command Prompt Navigate to folder where above docker-compose file has been downloaded.
 
 Step 3: Run 
+
+
+
+# Steps to Build solution and push image to docker
