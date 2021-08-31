@@ -24,6 +24,7 @@ If swagger page is loaded then app is running.
 ### Steps to import file
 
 Step 1: go to http://localhost:8080/swagger-ui.html#/
+
 Step 2: click on  /import-request Post link. & enter payload as below to load file for 2012 year 01 month 01 day and 0th hour data
 {
   "filenameToExtract": "pagecounts-20120101-000000.gz"
