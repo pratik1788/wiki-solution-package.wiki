@@ -26,17 +26,23 @@ If swagger page is loaded then app is running.
 Step 1: go to http://localhost:8080/swagger-ui.html#/
 
 Step 2: click on  /import-request Post link. & enter payload as below to load file for 2012 year 01 month 01 day and 0th hour data
+
 {
   "filenameToExtract": "pagecounts-20120101-000000.gz"
 }
-Expected Response body should shoe message as "Request to Load file has been successfully made. Please check import-status to get latest update"
+
+Expected Response body should show message as "Request to Load file has been successfully made. Please check import-status to get latest update"
 
 Step 3: Track Import Status using /import-status/{fileName}. & enter same file name as parameter "pagecounts-20120101-000000.gz"
+
 Response will lay down steps that are completed, look for "dataSinkSuccessful" as event name to ensure that file load is complete. It is observed that file load of 5 M record is taking around 20 minute.
 
 Step 4 : find Top 10 Page by Language   go to data-analyzer-controller & click on /getTop10byLanguage/{yearMonthDay}/{hour}}
+
 enter yearMonthDay as 20120101
+
 hour as 0
+
 Response will contain desired records.
 
 
