@@ -49,7 +49,7 @@ Response will contain desired records.
 
 
 
-# Steps to Build solution and push image to docker ( No Needed unless we want to make code change and re build )
+# Steps to Build solution and push image to docker ( Not Needed unless we want to make code change and re build )
 
 Overall Solution consists of 3 Repository listed as below
 
